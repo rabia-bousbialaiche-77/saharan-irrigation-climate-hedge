@@ -6,6 +6,16 @@ Authors: **Rabia Bousbia Laiche** (ORCID [0000-0002-0150-4310](https://orcid.org
 
 Archive (all versions): [https://doi.org/10.5281/zenodo.25055629](https://doi.org/10.5281/zenodo.25055629) (Zenodo concept DOI). Version 1.1.0: [10.5281/zenodo.25068316](https://doi.org/10.5281/zenodo.25068316); version 1.0.0: [10.5281/zenodo.25055630](https://doi.org/10.5281/zenodo.25055630).
 
+## What is new in v1.2.0
+
+Version 1.2.0 goes with the French version revised after peer review. It adds:
+
+- `code/python/revision_analyses.py`: detrended validation of the Landsat series; Landsat sensor-era controls; distributed lags under quadratic trends and in first differences; a joint contemporaneous-and-lagged model; the unconditional lead placebo; area-weighted and Poisson PML estimates; the five non-oasis wilayas; small-T inference (t with T-1 df and a restricted wild bootstrap clustered by year, Webb weights, 9,999 draws); GRACE-GLDAS groundwater slopes for 2002-2019; finite-horizon Hotelling user cost and El Serafy income X = R - UC; and a valuation sensitivity table. Outputs: `tables/revision_*.csv`, `tables/revision_results.json`.
+- `code/python/figures_ar.py`: Arabic-labelled figures (`figures/fig*_ar.png`) for the Arabic version.
+- Figure 3 (French) now spells Ghardaïa with its diaeresis.
+
+The v1.0.0 and v1.1.0 scripts and data are unchanged.
+
 ## What is new in v1.1.0
 
 Version 1.1.0 goes with the French version of the paper (*L'irrigation saharienne est-elle une couverture contre le risque climatique ?*). It adds:
@@ -61,6 +71,8 @@ Validation of the satellite series: correlation (logs) 0.87 with MADR Série B p
 | `code/python/extra_analyses.py` | Additional analyses of the French version: lags, placebos, wilaya heterogeneity, climate correlation, El Serafy grid, electricity |
 | `code/python/figures_fr.py` | French-labelled figures 1–6 |
 | `code/python/data_inventory.py` | Data inventory (`tables/data_inventory.csv`) |
+| `code/python/revision_analyses.py` | Analyses added after peer review (tables 7 and 14 of the revised French paper) |
+| `code/python/figures_ar.py` | Arabic-labelled figures |
 | `data/` | All inputs and derived series; see `data/DATA_README.md` for every file, column and source |
 | `tables/`, `figures/` | Outputs reproduced by the scripts |
 
@@ -76,6 +88,8 @@ python code/python/figures.py
 python code/python/extra_analyses.py
 python code/python/figures_fr.py
 python code/python/data_inventory.py
+python code/python/revision_analyses.py
+python code/python/figures_ar.py
 ```
 
 The Earth Engine scripts run in the Code Editor (code.earthengine.google.com) and export CSV files to Google Drive; their outputs are included in `data/`, so the Python steps run without Earth Engine.

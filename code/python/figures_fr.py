@@ -87,7 +87,7 @@ ws = pd.read_csv(T / "extra_wilaya_effects.csv")
 fig, ax = plt.subplots(figsize=(6.3, 3.0))
 # Methods: coefficient du SPEI du Nord (t-1) estimé wilaya par wilaya (MCO en séries temporelles, tendance et SPEI local, Newey-West, 2 retards)
 # et dans le panel en retirant une oasis à la fois (Driscoll-Kraay); intervalles à 95 %.
-labs = [s.replace(" only (time series)", " seule (série temporelle)").replace("Panel without ", "Panel sans ") for s in ws["sample"]]
+labs = [s.replace(" only (time series)", " seule (série temporelle)").replace("Panel without ", "Panel sans ").replace("Ghardaia", "Ghardaïa") for s in ws["sample"]]
 y = np.arange(len(ws))[::-1]
 ax.errorbar(ws.coef, y, xerr=1.96 * ws.se, fmt="o", color=NAVY, ecolor="#7F8FA6", capsize=2); ax.axvline(0, color="k", lw=0.7)
 ax.set_yticks(y); ax.set_yticklabels(labs, fontsize=8); ax.set_xlabel("Effet du SPEI du Nord (t-1)")

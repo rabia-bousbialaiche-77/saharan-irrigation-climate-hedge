@@ -1,0 +1,21 @@
+block,file,rows,columns,cells,missing_cells,units,period,kb
+1 Landsat irrigated area (GEE),irrigated_area_core_wilayas_2000_2025.csv,130,6,780,0,5 wilaya,2000–2025,9.4
+1 Landsat irrigated area (GEE),irrigated_area_sahara_wilayas_2000_2025.csv,260,6,1560,0,10 wilaya,2000–2025,18.9
+2 Estimation panel,panel_sahara_irrigated_2000_2025.csv,260,23,5980,100,10 code,2000–2025,86.9
+2 Estimation panel,validation_irrigated_area.csv,40,27,1080,0,10 code,2016–2019,15.0
+3 Climate by wilaya,climate_panel_wilaya_1982_2025.csv,2112,11,23232,1440,48 code,1982–2025,290.9
+3 Climate by wilaya,gee_spei_v211_wilaya_1982_2024.csv,2064,4,8256,0,48 wilaya,1982–2024,110.8
+3 Climate by wilaya,spei_v211_wilaya_1982_2024.csv,2064,5,10320,0,48 code,1982–2024,115.5
+"4 Water storage (GRACE, GLDAS)",gee_grace_gldas_monthly_2002_2025.csv,576,4,2304,0,2 region,2002-01–2025-12,31.6
+"4 Water storage (GRACE, GLDAS)",grace_gldas_gws_annual_2002_2024.csv,46,6,276,0,2 region,2002–2024,3.6
+"4 Water storage (GRACE, GLDAS)",grace_gldas_gws_monthly_2002_2025.csv,576,7,4032,366,2 region,2002-01–2025-12,59.1
+"4 Water storage (GRACE, GLDAS)",grace_tws_annual_algeria.csv,25,6,150,0,,2002–2026,2.1
+"4 Water storage (GRACE, GLDAS)",grace_tws_monthly_algeria.csv,260,8,2080,0,,2002–2026,33.8
+"4 Water storage (GRACE, GLDAS)",grace_tws_trends.csv,4,6,24,2,,,0.4
+"5 Official statistics (MADR, DSA)",el_oued_local_anchors.csv,21,13,273,4,,2002–2025,5.6
+"5 Official statistics (MADR, DSA)",el_oued_potato_1999_2024.csv,26,8,208,67,,1999–2024,4.4
+"5 Official statistics (MADR, DSA)",production_wilaya_serieB_2016_2019.csv,192,17,3264,0,48 code,2016–2019,23.4
+"6 National series (FAOSTAT, WDI)",faostat_algeria_national_2000_2024.csv,175,5,875,0,7 Item,2000–2024,7.8
+"6 National series (FAOSTAT, WDI)",faostat_producer_prices_algeria_2000_2024.csv,280,6,1680,156,6 Item,2000–2025,17.7
+"6 National series (FAOSTAT, WDI)",wdi_algeria_water_agri_2000_2025.csv,26,28,728,42,,2000–2025,9.5
+"6 National series (FAOSTAT, WDI)",wdi_indicator_names.csv,27,2,54,0,,,1.8

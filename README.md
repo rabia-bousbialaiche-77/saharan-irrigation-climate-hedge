@@ -4,7 +4,18 @@ Code and data for the paper prepared for the 7th International Conference on Dev
 
 Authors: **Rabia Bousbia Laiche** (ORCID [0000-0002-0150-4310](https://orcid.org/0000-0002-0150-4310)) and **Rachid Belmessaoud**, University of El Oued, Algeria.
 
-Archived version: [https://doi.org/10.5281/zenodo.25055630](https://doi.org/10.5281/zenodo.25055630) (Zenodo, v1.0.0)
+Archive (all versions): [https://doi.org/10.5281/zenodo.25055629](https://doi.org/10.5281/zenodo.25055629) (Zenodo concept DOI). Version 1.0.0: [10.5281/zenodo.25055630](https://doi.org/10.5281/zenodo.25055630).
+
+## What is new in v1.1.0
+
+Version 1.1.0 goes with the French version of the paper (*L'irrigation saharienne est-elle une couverture contre le risque climatique ?*). It adds:
+
+- `code/python/extra_analyses.py`: correlation of northern and oasis droughts, growth by wilaya, distributed lags (t−1, t−2) and a lead placebo (t+1), a palm-grove placebo outcome, wilaya-specific and leave-one-oasis-out estimates, the El Serafy user-cost grid, and the electricity cost of the hedge;
+- `code/python/figures_fr.py`: the six French-labelled figures (`figures/fig*_fr.png`);
+- `code/python/data_inventory.py`: rows, columns, units and period of every data file (`tables/data_inventory.csv`), the counts quoted in the paper's data description;
+- the corresponding tables (`tables/extra_*.csv`, `tables/extra_results.json`, `tables/descriptive_core5.csv`).
+
+No input data changed; every v1.0.0 result is unchanged.
 
 ## Question and design
 
@@ -47,6 +58,9 @@ Validation of the satellite series: correlation (logs) 0.87 with MADR Série B p
 | `code/python/identification_checks.py` | Quadratic trends, first differences, sub-periods |
 | `code/python/phase2_user_cost.py` | Price channel, pumping cost, Hotelling and El Serafy user cost, net hedge value |
 | `code/python/figures.py` | Figures 1–3 and `tables/phase1_specifications.csv` |
+| `code/python/extra_analyses.py` | Additional analyses of the French version: lags, placebos, wilaya heterogeneity, climate correlation, El Serafy grid, electricity |
+| `code/python/figures_fr.py` | French-labelled figures 1–6 |
+| `code/python/data_inventory.py` | Data inventory (`tables/data_inventory.csv`) |
 | `data/` | All inputs and derived series; see `data/DATA_README.md` for every file, column and source |
 | `tables/`, `figures/` | Outputs reproduced by the scripts |
 
@@ -59,9 +73,27 @@ python code/python/estimate_hedge.py
 python code/python/identification_checks.py > tables/phase1_identification_checks.txt
 python code/python/phase2_user_cost.py
 python code/python/figures.py
+python code/python/extra_analyses.py
+python code/python/figures_fr.py
+python code/python/data_inventory.py
 ```
 
 The Earth Engine scripts run in the Code Editor (code.earthengine.google.com) and export CSV files to Google Drive; their outputs are included in `data/`, so the Python steps run without Earth Engine.
+
+## Data inventory
+
+20 CSV files in six blocks, 9,164 rows and 67,156 cells (848 KB); see `tables/data_inventory.csv`.
+
+| Block | Files | Units and period | Rows |
+|---|---|---|---|
+| Landsat irrigated area (GEE) | 2 | 10 Saharan wilayas (5 oases), 2000–2025 | 390 |
+| Estimation panel and validation | 2 | 10 wilayas × 26 seasons; 40 validated wilaya-years 2016–2019 | 300 |
+| Climate by wilaya (CHIRPS, SPEI) | 3 | 48 wilayas, 1982–2025 | 6,240 |
+| Water storage (GRACE, GLDAS) | 6 | 2 regions, monthly 2002–2025; TWS Apr 2002–Aug 2026 | 1,487 |
+| Official statistics (MADR, DSA) | 3 | 48 wilayas 2016–2019; El Oued 1999–2024; 18 local indicators | 239 |
+| National series (FAOSTAT, WDI) | 4 | 7 crops, 6 prices, 27 indicators, 2000–2025 | 508 |
+
+Estimation samples: 120 wilaya-seasons (5 oases × 2001–2024) and 240 (10 Saharan wilayas).
 
 ## Known limits of the data
 

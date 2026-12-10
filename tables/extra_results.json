@@ -1,0 +1,15 @@
+{
+ "climate": {
+  "corr_north_oases_1982_2024": 0.6462410907541639,
+  "corr_2001_2024": 0.7178875343758582,
+  "north_dry_years": 17,
+  "joint_dry_years": 13
+ },
+ "electricity": {
+  "extra_water_Mm3": 110.54275809279837,
+  "energy_GWh": 27.38445598207959,
+  "cost_full_MDA": 150.05586499940333,
+  "subsidy_MDA": 97.53631224961217
+ },
+ "corr_detrended_area_vs_north_lag": -0.35406177930532157
+}

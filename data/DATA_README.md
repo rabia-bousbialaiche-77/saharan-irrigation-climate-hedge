@@ -1,6 +1,6 @@
 # Data inventory — ICDE 2027 paper (Saharan agriculture, climate hedge, groundwater)
 
-Collected 10 December 2026. All files are wilaya-level unless stated. Wilaya codes are the 48-wilaya ONS codes (1 Adrar ... 48 Relizane).
+Collected 10 December 2026. Inventory: 20 CSV files, 9,164 rows, 67,156 cells (848 KB); per-file rows, columns, units and period in `tables/data_inventory.csv` (built by `code/python/data_inventory.py`). All files are wilaya-level unless stated. Wilaya codes are the 48-wilaya ONS codes (1 Adrar ... 48 Relizane).
 Saharan group (sahara = 1, 10 wilayas): Adrar, Laghouat, Biskra, Béchar, Tamanrasset, Ouargla, Illizi, Tindouf, El Oued, Ghardaïa.
 
 ## 1. climate_panel_wilaya_1982_2025.csv  (48 wilayas x 1982-2025)

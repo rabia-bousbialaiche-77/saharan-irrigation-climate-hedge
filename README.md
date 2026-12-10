@@ -4,7 +4,7 @@ Code and data for the paper prepared for the 7th International Conference on Dev
 
 Authors: **Rabia Bousbia Laiche** (ORCID [0000-0002-0150-4310](https://orcid.org/0000-0002-0150-4310)) and **Rachid Belmessaoud**, University of El Oued, Algeria.
 
-Archive (all versions): [https://doi.org/10.5281/zenodo.25055629](https://doi.org/10.5281/zenodo.25055629) (Zenodo concept DOI). Version 1.1.0: [10.5281/zenodo.25068316](https://doi.org/10.5281/zenodo.25068316); version 1.0.0: [10.5281/zenodo.25055630](https://doi.org/10.5281/zenodo.25055630).
+Archive (all versions): [https://doi.org/10.5281/zenodo.25055629](https://doi.org/10.5281/zenodo.25055629) (Zenodo concept DOI). Version 1.2.0: [10.5281/zenodo.25071312](https://doi.org/10.5281/zenodo.25071312); version 1.1.0: [10.5281/zenodo.25068316](https://doi.org/10.5281/zenodo.25068316); version 1.0.0: [10.5281/zenodo.25055630](https://doi.org/10.5281/zenodo.25055630).
 
 ## What is new in v1.2.0
 

@@ -1,0 +1,281 @@
+Item,Element,Year,Unit,Value,Flag
+Barley,Producer Price (LCU/tonne),2000,LCU,10000.0,A
+Barley,Producer Price (LCU/tonne),2001,LCU,10000.0,A
+Barley,Producer Price (LCU/tonne),2002,LCU,10000.0,A
+Barley,Producer Price (LCU/tonne),2003,LCU,14000.0,A
+Barley,Producer Price (LCU/tonne),2004,LCU,14000.0,A
+Barley,Producer Price (LCU/tonne),2005,LCU,14000.0,A
+Barley,Producer Price (LCU/tonne),2006,LCU,15000.0,A
+Barley,Producer Price (LCU/tonne),2007,LCU,15000.0,A
+Barley,Producer Price (LCU/tonne),2008,LCU,25000.0,A
+Barley,Producer Price (LCU/tonne),2009,LCU,25000.0,A
+Barley,Producer Price (LCU/tonne),2010,LCU,25000.0,A
+Barley,Producer Price (LCU/tonne),2011,LCU,25000.0,A
+Barley,Producer Price (LCU/tonne),2012,LCU,25000.0,A
+Barley,Producer Price (LCU/tonne),2013,LCU,25000.0,A
+Barley,Producer Price (LCU/tonne),2014,LCU,25000.0,A
+Barley,Producer Price (LCU/tonne),2015,LCU,25000.0,A
+Barley,Producer Price (LCU/tonne),2016,LCU,25000.0,A
+Barley,Producer Price (LCU/tonne),2017,LCU,25000.0,A
+Barley,Producer Price (LCU/tonne),2018,LCU,25000.0,A
+Barley,Producer Price (LCU/tonne),2019,LCU,25000.0,A
+Barley,Producer Price (LCU/tonne),2020,LCU,25000.0,A
+Barley,Producer Price (LCU/tonne),2021,LCU,25000.0,A
+Barley,Producer Price Index (2014-2016 = 100),2000,,40.0,E
+Barley,Producer Price Index (2014-2016 = 100),2001,,40.0,E
+Barley,Producer Price Index (2014-2016 = 100),2002,,40.0,E
+Barley,Producer Price Index (2014-2016 = 100),2003,,56.0,E
+Barley,Producer Price Index (2014-2016 = 100),2004,,56.0,E
+Barley,Producer Price Index (2014-2016 = 100),2005,,56.0,E
+Barley,Producer Price Index (2014-2016 = 100),2006,,60.0,E
+Barley,Producer Price Index (2014-2016 = 100),2007,,60.0,E
+Barley,Producer Price Index (2014-2016 = 100),2008,,100.0,E
+Barley,Producer Price Index (2014-2016 = 100),2009,,100.0,E
+Barley,Producer Price Index (2014-2016 = 100),2010,,100.0,E
+Barley,Producer Price Index (2014-2016 = 100),2011,,100.0,E
+Barley,Producer Price Index (2014-2016 = 100),2012,,100.0,E
+Barley,Producer Price Index (2014-2016 = 100),2013,,100.0,E
+Barley,Producer Price Index (2014-2016 = 100),2014,,100.0,E
+Barley,Producer Price Index (2014-2016 = 100),2015,,100.0,E
+Barley,Producer Price Index (2014-2016 = 100),2016,,100.0,E
+Barley,Producer Price Index (2014-2016 = 100),2017,,100.0,E
+Barley,Producer Price Index (2014-2016 = 100),2018,,100.0,E
+Barley,Producer Price Index (2014-2016 = 100),2019,,100.0,E
+Barley,Producer Price Index (2014-2016 = 100),2020,,100.0,E
+Barley,Producer Price Index (2014-2016 = 100),2021,,100.0,E
+Barley,Producer Price Index (2014-2016 = 100),2022,,98.87,E
+Barley,Producer Price Index (2014-2016 = 100),2023,,99.14,E
+Barley,Producer Price Index (2014-2016 = 100),2024,,100.07,E
+Barley,Producer Price Index (2014-2016 = 100),2025,,99.71,E
+Dates,Producer Price (LCU/tonne),2002,LCU,102000.0,A
+Dates,Producer Price (LCU/tonne),2003,LCU,92000.0,A
+Dates,Producer Price (LCU/tonne),2004,LCU,106000.0,A
+Dates,Producer Price (LCU/tonne),2005,LCU,115000.0,A
+Dates,Producer Price (LCU/tonne),2006,LCU,129000.0,A
+Dates,Producer Price (LCU/tonne),2007,LCU,137000.0,A
+Dates,Producer Price (LCU/tonne),2008,LCU,159000.0,A
+Dates,Producer Price (LCU/tonne),2009,LCU,184000.0,A
+Dates,Producer Price (LCU/tonne),2010,LCU,214000.0,A
+Dates,Producer Price (LCU/tonne),2011,LCU,238000.0,A
+Dates,Producer Price (LCU/tonne),2012,LCU,263000.0,A
+Dates,Producer Price (LCU/tonne),2013,LCU,298000.0,A
+Dates,Producer Price (LCU/tonne),2014,LCU,342750.0,A
+Dates,Producer Price (LCU/tonne),2015,LCU,372000.0,A
+Dates,Producer Price (LCU/tonne),2016,LCU,405000.0,A
+Dates,Producer Price (LCU/tonne),2017,LCU,422000.0,A
+Dates,Producer Price (LCU/tonne),2018,LCU,393000.0,A
+Dates,Producer Price (LCU/tonne),2019,LCU,435000.0,A
+Dates,Producer Price (LCU/tonne),2020,LCU,411376.1,A
+Dates,Producer Price (LCU/tonne),2021,LCU,402550.4,A
+Dates,Producer Price Index (2014-2016 = 100),2000,,16.32,E
+Dates,Producer Price Index (2014-2016 = 100),2001,,17.73,E
+Dates,Producer Price Index (2014-2016 = 100),2002,,27.33,E
+Dates,Producer Price Index (2014-2016 = 100),2003,,24.65,E
+Dates,Producer Price Index (2014-2016 = 100),2004,,28.4,E
+Dates,Producer Price Index (2014-2016 = 100),2005,,30.81,E
+Dates,Producer Price Index (2014-2016 = 100),2006,,34.56,E
+Dates,Producer Price Index (2014-2016 = 100),2007,,36.7,E
+Dates,Producer Price Index (2014-2016 = 100),2008,,42.6,E
+Dates,Producer Price Index (2014-2016 = 100),2009,,49.3,E
+Dates,Producer Price Index (2014-2016 = 100),2010,,57.33,E
+Dates,Producer Price Index (2014-2016 = 100),2011,,63.76,E
+Dates,Producer Price Index (2014-2016 = 100),2012,,70.46,E
+Dates,Producer Price Index (2014-2016 = 100),2013,,79.84,E
+Dates,Producer Price Index (2014-2016 = 100),2014,,91.83,E
+Dates,Producer Price Index (2014-2016 = 100),2015,,99.67,E
+Dates,Producer Price Index (2014-2016 = 100),2016,,108.51,E
+Dates,Producer Price Index (2014-2016 = 100),2017,,113.06,E
+Dates,Producer Price Index (2014-2016 = 100),2018,,105.29,E
+Dates,Producer Price Index (2014-2016 = 100),2019,,116.54,E
+Dates,Producer Price Index (2014-2016 = 100),2020,,110.21,E
+Dates,Producer Price Index (2014-2016 = 100),2021,,107.85,E
+Dates,Producer Price Index (2014-2016 = 100),2022,,115.58,E
+Dates,Producer Price Index (2014-2016 = 100),2023,,116.31,E
+Dates,Producer Price Index (2014-2016 = 100),2024,,115.35,E
+Dates,Producer Price Index (2014-2016 = 100),2025,,115.17,E
+"Onions and shallots, dry (excluding dehydrated)",Producer Price (LCU/tonne),2002,LCU,24000.0,A
+"Onions and shallots, dry (excluding dehydrated)",Producer Price (LCU/tonne),2003,LCU,19000.0,A
+"Onions and shallots, dry (excluding dehydrated)",Producer Price (LCU/tonne),2004,LCU,21000.0,A
+"Onions and shallots, dry (excluding dehydrated)",Producer Price (LCU/tonne),2005,LCU,20000.0,A
+"Onions and shallots, dry (excluding dehydrated)",Producer Price (LCU/tonne),2006,LCU,24000.0,A
+"Onions and shallots, dry (excluding dehydrated)",Producer Price (LCU/tonne),2007,LCU,21000.0,A
+"Onions and shallots, dry (excluding dehydrated)",Producer Price (LCU/tonne),2008,LCU,24000.0,A
+"Onions and shallots, dry (excluding dehydrated)",Producer Price (LCU/tonne),2009,LCU,34000.0,A
+"Onions and shallots, dry (excluding dehydrated)",Producer Price (LCU/tonne),2010,LCU,38000.0,A
+"Onions and shallots, dry (excluding dehydrated)",Producer Price (LCU/tonne),2011,LCU,28000.0,A
+"Onions and shallots, dry (excluding dehydrated)",Producer Price (LCU/tonne),2012,LCU,37000.0,A
+"Onions and shallots, dry (excluding dehydrated)",Producer Price (LCU/tonne),2013,LCU,48000.0,A
+"Onions and shallots, dry (excluding dehydrated)",Producer Price (LCU/tonne),2014,LCU,25166.7,A
+"Onions and shallots, dry (excluding dehydrated)",Producer Price (LCU/tonne),2015,LCU,51000.0,A
+"Onions and shallots, dry (excluding dehydrated)",Producer Price (LCU/tonne),2016,LCU,45000.0,A
+"Onions and shallots, dry (excluding dehydrated)",Producer Price (LCU/tonne),2017,LCU,34000.0,A
+"Onions and shallots, dry (excluding dehydrated)",Producer Price (LCU/tonne),2018,LCU,31000.0,A
+"Onions and shallots, dry (excluding dehydrated)",Producer Price (LCU/tonne),2019,LCU,38000.0,A
+"Onions and shallots, dry (excluding dehydrated)",Producer Price (LCU/tonne),2020,LCU,40558.6,A
+"Onions and shallots, dry (excluding dehydrated)",Producer Price (LCU/tonne),2021,LCU,33755.0,A
+"Onions and shallots, dry (excluding dehydrated)",Producer Price Index (2014-2016 = 100),2000,,33.18,E
+"Onions and shallots, dry (excluding dehydrated)",Producer Price Index (2014-2016 = 100),2001,,44.87,E
+"Onions and shallots, dry (excluding dehydrated)",Producer Price Index (2014-2016 = 100),2002,,59.42,E
+"Onions and shallots, dry (excluding dehydrated)",Producer Price Index (2014-2016 = 100),2003,,47.04,E
+"Onions and shallots, dry (excluding dehydrated)",Producer Price Index (2014-2016 = 100),2004,,51.99,E
+"Onions and shallots, dry (excluding dehydrated)",Producer Price Index (2014-2016 = 100),2005,,49.52,E
+"Onions and shallots, dry (excluding dehydrated)",Producer Price Index (2014-2016 = 100),2006,,59.42,E
+"Onions and shallots, dry (excluding dehydrated)",Producer Price Index (2014-2016 = 100),2007,,51.99,E
+"Onions and shallots, dry (excluding dehydrated)",Producer Price Index (2014-2016 = 100),2008,,59.42,E
+"Onions and shallots, dry (excluding dehydrated)",Producer Price Index (2014-2016 = 100),2009,,84.18,E
+"Onions and shallots, dry (excluding dehydrated)",Producer Price Index (2014-2016 = 100),2010,,94.09,E
+"Onions and shallots, dry (excluding dehydrated)",Producer Price Index (2014-2016 = 100),2011,,69.33,E
+"Onions and shallots, dry (excluding dehydrated)",Producer Price Index (2014-2016 = 100),2012,,91.61,E
+"Onions and shallots, dry (excluding dehydrated)",Producer Price Index (2014-2016 = 100),2013,,118.84,E
+"Onions and shallots, dry (excluding dehydrated)",Producer Price Index (2014-2016 = 100),2014,,62.31,E
+"Onions and shallots, dry (excluding dehydrated)",Producer Price Index (2014-2016 = 100),2015,,126.27,E
+"Onions and shallots, dry (excluding dehydrated)",Producer Price Index (2014-2016 = 100),2016,,111.42,E
+"Onions and shallots, dry (excluding dehydrated)",Producer Price Index (2014-2016 = 100),2017,,84.18,E
+"Onions and shallots, dry (excluding dehydrated)",Producer Price Index (2014-2016 = 100),2018,,76.75,E
+"Onions and shallots, dry (excluding dehydrated)",Producer Price Index (2014-2016 = 100),2019,,94.09,E
+"Onions and shallots, dry (excluding dehydrated)",Producer Price Index (2014-2016 = 100),2020,,100.42,E
+"Onions and shallots, dry (excluding dehydrated)",Producer Price Index (2014-2016 = 100),2021,,83.57,E
+"Onions and shallots, dry (excluding dehydrated)",Producer Price Index (2014-2016 = 100),2022,,85.04,E
+"Onions and shallots, dry (excluding dehydrated)",Producer Price Index (2014-2016 = 100),2023,,125.87,E
+"Onions and shallots, dry (excluding dehydrated)",Producer Price Index (2014-2016 = 100),2024,,147.82,E
+"Onions and shallots, dry (excluding dehydrated)",Producer Price Index (2014-2016 = 100),2025,,170.1,E
+Potatoes,Producer Price (LCU/tonne),2002,LCU,26000.0,A
+Potatoes,Producer Price (LCU/tonne),2003,LCU,19000.0,A
+Potatoes,Producer Price (LCU/tonne),2004,LCU,19000.0,A
+Potatoes,Producer Price (LCU/tonne),2005,LCU,17000.0,A
+Potatoes,Producer Price (LCU/tonne),2006,LCU,28000.0,A
+Potatoes,Producer Price (LCU/tonne),2007,LCU,41000.0,A
+Potatoes,Producer Price (LCU/tonne),2008,LCU,28000.0,A
+Potatoes,Producer Price (LCU/tonne),2009,LCU,34000.0,A
+Potatoes,Producer Price (LCU/tonne),2010,LCU,28000.0,A
+Potatoes,Producer Price (LCU/tonne),2011,LCU,31000.0,A
+Potatoes,Producer Price (LCU/tonne),2012,LCU,43000.0,A
+Potatoes,Producer Price (LCU/tonne),2013,LCU,29000.0,A
+Potatoes,Producer Price (LCU/tonne),2014,LCU,39000.0,A
+Potatoes,Producer Price (LCU/tonne),2015,LCU,43000.0,A
+Potatoes,Producer Price (LCU/tonne),2016,LCU,31000.0,A
+Potatoes,Producer Price (LCU/tonne),2017,LCU,45000.0,A
+Potatoes,Producer Price (LCU/tonne),2018,LCU,44000.0,A
+Potatoes,Producer Price (LCU/tonne),2019,LCU,39000.0,A
+Potatoes,Producer Price (LCU/tonne),2020,LCU,34311.0,A
+Potatoes,Producer Price (LCU/tonne),2021,LCU,54831.8,A
+Potatoes,Producer Price Index (2014-2016 = 100),2000,,42.78,E
+Potatoes,Producer Price Index (2014-2016 = 100),2001,,47.04,E
+Potatoes,Producer Price Index (2014-2016 = 100),2002,,69.03,E
+Potatoes,Producer Price Index (2014-2016 = 100),2003,,50.44,E
+Potatoes,Producer Price Index (2014-2016 = 100),2004,,50.44,E
+Potatoes,Producer Price Index (2014-2016 = 100),2005,,45.13,E
+Potatoes,Producer Price Index (2014-2016 = 100),2006,,74.34,E
+Potatoes,Producer Price Index (2014-2016 = 100),2007,,108.85,E
+Potatoes,Producer Price Index (2014-2016 = 100),2008,,74.34,E
+Potatoes,Producer Price Index (2014-2016 = 100),2009,,90.27,E
+Potatoes,Producer Price Index (2014-2016 = 100),2010,,74.34,E
+Potatoes,Producer Price Index (2014-2016 = 100),2011,,82.3,E
+Potatoes,Producer Price Index (2014-2016 = 100),2012,,114.16,E
+Potatoes,Producer Price Index (2014-2016 = 100),2013,,76.99,E
+Potatoes,Producer Price Index (2014-2016 = 100),2014,,103.54,E
+Potatoes,Producer Price Index (2014-2016 = 100),2015,,114.16,E
+Potatoes,Producer Price Index (2014-2016 = 100),2016,,82.3,E
+Potatoes,Producer Price Index (2014-2016 = 100),2017,,119.47,E
+Potatoes,Producer Price Index (2014-2016 = 100),2018,,116.81,E
+Potatoes,Producer Price Index (2014-2016 = 100),2019,,103.54,E
+Potatoes,Producer Price Index (2014-2016 = 100),2020,,91.09,E
+Potatoes,Producer Price Index (2014-2016 = 100),2021,,145.57,E
+Potatoes,Producer Price Index (2014-2016 = 100),2022,,125.87,E
+Potatoes,Producer Price Index (2014-2016 = 100),2023,,152.1,E
+Potatoes,Producer Price Index (2014-2016 = 100),2024,,159.95,E
+Potatoes,Producer Price Index (2014-2016 = 100),2025,,167.8,E
+Tomatoes,Producer Price (LCU/tonne),2002,LCU,28000.0,A
+Tomatoes,Producer Price (LCU/tonne),2003,LCU,29000.0,A
+Tomatoes,Producer Price (LCU/tonne),2004,LCU,21000.0,A
+Tomatoes,Producer Price (LCU/tonne),2005,LCU,29000.0,A
+Tomatoes,Producer Price (LCU/tonne),2006,LCU,32000.0,A
+Tomatoes,Producer Price (LCU/tonne),2007,LCU,32000.0,A
+Tomatoes,Producer Price (LCU/tonne),2008,LCU,37000.0,A
+Tomatoes,Producer Price (LCU/tonne),2009,LCU,44000.0,A
+Tomatoes,Producer Price (LCU/tonne),2010,LCU,41000.0,A
+Tomatoes,Producer Price (LCU/tonne),2011,LCU,42000.0,A
+Tomatoes,Producer Price (LCU/tonne),2012,LCU,51000.0,A
+Tomatoes,Producer Price (LCU/tonne),2013,LCU,46000.0,A
+Tomatoes,Producer Price (LCU/tonne),2014,LCU,50000.0,A
+Tomatoes,Producer Price (LCU/tonne),2015,LCU,53000.0,A
+Tomatoes,Producer Price (LCU/tonne),2016,LCU,43000.0,A
+Tomatoes,Producer Price (LCU/tonne),2017,LCU,70000.0,A
+Tomatoes,Producer Price (LCU/tonne),2018,LCU,62000.0,A
+Tomatoes,Producer Price (LCU/tonne),2019,LCU,58000.0,A
+Tomatoes,Producer Price (LCU/tonne),2020,LCU,53746.8,A
+Tomatoes,Producer Price (LCU/tonne),2021,LCU,64546.4,A
+Tomatoes,Producer Price Index (2014-2016 = 100),2000,,55.22,E
+Tomatoes,Producer Price Index (2014-2016 = 100),2001,,55.01,E
+Tomatoes,Producer Price Index (2014-2016 = 100),2002,,57.53,E
+Tomatoes,Producer Price Index (2014-2016 = 100),2003,,59.59,E
+Tomatoes,Producer Price Index (2014-2016 = 100),2004,,43.15,E
+Tomatoes,Producer Price Index (2014-2016 = 100),2005,,59.59,E
+Tomatoes,Producer Price Index (2014-2016 = 100),2006,,65.75,E
+Tomatoes,Producer Price Index (2014-2016 = 100),2007,,65.75,E
+Tomatoes,Producer Price Index (2014-2016 = 100),2008,,76.03,E
+Tomatoes,Producer Price Index (2014-2016 = 100),2009,,90.41,E
+Tomatoes,Producer Price Index (2014-2016 = 100),2010,,84.25,E
+Tomatoes,Producer Price Index (2014-2016 = 100),2011,,86.3,E
+Tomatoes,Producer Price Index (2014-2016 = 100),2012,,104.79,E
+Tomatoes,Producer Price Index (2014-2016 = 100),2013,,94.52,E
+Tomatoes,Producer Price Index (2014-2016 = 100),2014,,102.74,E
+Tomatoes,Producer Price Index (2014-2016 = 100),2015,,108.9,E
+Tomatoes,Producer Price Index (2014-2016 = 100),2016,,88.36,E
+Tomatoes,Producer Price Index (2014-2016 = 100),2017,,143.84,E
+Tomatoes,Producer Price Index (2014-2016 = 100),2018,,127.4,E
+Tomatoes,Producer Price Index (2014-2016 = 100),2019,,119.18,E
+Tomatoes,Producer Price Index (2014-2016 = 100),2020,,110.44,E
+Tomatoes,Producer Price Index (2014-2016 = 100),2021,,132.63,E
+Tomatoes,Producer Price Index (2014-2016 = 100),2022,,131.46,E
+Tomatoes,Producer Price Index (2014-2016 = 100),2023,,131.45,E
+Tomatoes,Producer Price Index (2014-2016 = 100),2024,,133.05,E
+Tomatoes,Producer Price Index (2014-2016 = 100),2025,,134.57,E
+Wheat,Producer Price (LCU/tonne),2000,LCU,19000.0,A
+Wheat,Producer Price (LCU/tonne),2001,LCU,19000.0,A
+Wheat,Producer Price (LCU/tonne),2002,LCU,19000.0,A
+Wheat,Producer Price (LCU/tonne),2003,LCU,19000.0,A
+Wheat,Producer Price (LCU/tonne),2004,LCU,19000.0,A
+Wheat,Producer Price (LCU/tonne),2005,LCU,19000.0,A
+Wheat,Producer Price (LCU/tonne),2006,LCU,20000.0,A
+Wheat,Producer Price (LCU/tonne),2007,LCU,21000.0,A
+Wheat,Producer Price (LCU/tonne),2008,LCU,45000.0,A
+Wheat,Producer Price (LCU/tonne),2009,LCU,45000.0,A
+Wheat,Producer Price (LCU/tonne),2010,LCU,45000.0,A
+Wheat,Producer Price (LCU/tonne),2011,LCU,45000.0,A
+Wheat,Producer Price (LCU/tonne),2012,LCU,45000.0,A
+Wheat,Producer Price (LCU/tonne),2013,LCU,45000.0,A
+Wheat,Producer Price (LCU/tonne),2014,LCU,45000.0,A
+Wheat,Producer Price (LCU/tonne),2015,LCU,45000.0,A
+Wheat,Producer Price (LCU/tonne),2016,LCU,45000.0,A
+Wheat,Producer Price (LCU/tonne),2017,LCU,45000.0,A
+Wheat,Producer Price (LCU/tonne),2018,LCU,45000.0,A
+Wheat,Producer Price (LCU/tonne),2019,LCU,45000.0,A
+Wheat,Producer Price (LCU/tonne),2020,LCU,45000.0,A
+Wheat,Producer Price (LCU/tonne),2021,LCU,45000.0,A
+Wheat,Producer Price Index (2014-2016 = 100),2000,,42.22,E
+Wheat,Producer Price Index (2014-2016 = 100),2001,,42.22,E
+Wheat,Producer Price Index (2014-2016 = 100),2002,,42.22,E
+Wheat,Producer Price Index (2014-2016 = 100),2003,,42.22,E
+Wheat,Producer Price Index (2014-2016 = 100),2004,,42.22,E
+Wheat,Producer Price Index (2014-2016 = 100),2005,,42.22,E
+Wheat,Producer Price Index (2014-2016 = 100),2006,,44.44,E
+Wheat,Producer Price Index (2014-2016 = 100),2007,,46.67,E
+Wheat,Producer Price Index (2014-2016 = 100),2008,,100.0,E
+Wheat,Producer Price Index (2014-2016 = 100),2009,,100.0,E
+Wheat,Producer Price Index (2014-2016 = 100),2010,,100.0,E
+Wheat,Producer Price Index (2014-2016 = 100),2011,,100.0,E
+Wheat,Producer Price Index (2014-2016 = 100),2012,,100.0,E
+Wheat,Producer Price Index (2014-2016 = 100),2013,,100.0,E
+Wheat,Producer Price Index (2014-2016 = 100),2014,,100.0,E
+Wheat,Producer Price Index (2014-2016 = 100),2015,,100.0,E
+Wheat,Producer Price Index (2014-2016 = 100),2016,,100.0,E
+Wheat,Producer Price Index (2014-2016 = 100),2017,,100.0,E
+Wheat,Producer Price Index (2014-2016 = 100),2018,,100.0,E
+Wheat,Producer Price Index (2014-2016 = 100),2019,,100.0,E
+Wheat,Producer Price Index (2014-2016 = 100),2020,,100.0,E
+Wheat,Producer Price Index (2014-2016 = 100),2021,,100.0,E
+Wheat,Producer Price Index (2014-2016 = 100),2022,,99.17,E
+Wheat,Producer Price Index (2014-2016 = 100),2023,,97.2,E
+Wheat,Producer Price Index (2014-2016 = 100),2024,,104.31,E
+Wheat,Producer Price Index (2014-2016 = 100),2025,,100.0,E

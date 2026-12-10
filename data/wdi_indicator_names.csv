@@ -1,0 +1,28 @@
+Indicator Code,Indicator Name
+SP.RUR.TOTL.ZS,Rural population (% of total population)
+SP.POP.TOTL,"Population, total"
+FR.INR.RINR,Real interest rate (%)
+ER.H2O.INTR.PC,Renewable internal freshwater resources per capita (cubic meters)
+ER.H2O.FWST.ZS,Level of water stress: freshwater withdrawal as a proportion of available freshwater resources
+ER.GDP.FWTL.M3.KD,"Water productivity, total (constant 2015 US$ GDP per cubic meter of total freshwater withdrawal)"
+AG.PRD.CREL.MT,Cereal production (metric tons)
+AG.LND.PRCP.MM,Average precipitation in depth (mm per year)
+AG.CON.FERT.ZS,Fertilizer consumption (kilograms per hectare of arable land)
+NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing, value added (% of GDP)"
+FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)"
+ER.H2O.INTR.K3,"Renewable internal freshwater resources, total (billion cubic meters)"
+FR.INR.LEND,Lending interest rate (%)
+NY.GDP.DEFL.ZS,GDP deflator (base year varies by country)
+NY.GDP.DEFL.KD.ZG,"Inflation, GDP deflator (annual %)"
+NV.AGR.TOTL.KN,"Agriculture, forestry, and fishing, value added (constant LCU)"
+SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment) (modeled ILO estimate)
+NV.AGR.TOTL.KD.ZG,"Agriculture, forestry, and fishing, value added (annual % growth)"
+PA.NUS.FCRF,"Official exchange rate (LCU per US$, period average)"
+ER.H2O.FWTL.K3,"Annual freshwater withdrawals, total (billion cubic meters)"
+ER.H2O.FWAG.ZS,"Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+AG.YLD.CREL.KG,Cereal yield (kg per hectare)
+AG.PRD.CROP.XD,Crop production index (2014-2016 = 100)
+NV.AGR.TOTL.KD,"Agriculture, forestry, and fishing, value added (constant 2015 US$)"
+AG.PRD.FOOD.XD,Food production index (2014-2016 = 100)
+AG.LND.CREL.HA,Land under cereal production (hectares)
+AG.LND.IRIG.AG.ZS,Agricultural irrigated land (% of total agricultural land)

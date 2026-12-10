@@ -1,0 +1,5 @@
+numpy>=2.0
+pandas>=2.2
+statsmodels>=0.14
+linearmodels>=6.0
+matplotlib>=3.9

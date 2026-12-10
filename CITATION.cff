@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+title: "Code and data for: Is Saharan irrigation a climate hedge? Northern drought, groundwater mining and adjusted farm income in Algeria"
+authors:
+  - family-names: "Bousbia Laiche"
+    given-names: "Rabia"
+    orcid: "https://orcid.org/0000-0002-0150-4310"
+    affiliation: "University of El Oued, Algeria"
+  - family-names: "Belmessaoud"
+    given-names: "Rachid"
+    affiliation: "University of El Oued, Algeria"
+version: "1.0.0"
+date-released: "2026-12-10"
+license: MIT
+repository-code: "https://github.com/rabia-bousbialaiche-77/saharan-irrigation-climate-hedge"
+keywords:
+  - Saharan agriculture
+  - climate hedge
+  - drought
+  - groundwater depletion
+  - GRACE
+  - Landsat
+  - Google Earth Engine
+  - user cost
+  - El Serafy
+  - Algeria

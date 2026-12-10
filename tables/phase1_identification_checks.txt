@@ -1,0 +1,9 @@
+north SPEI-6 (lagged) by year: {2000: -1.56, 2001: -1.05, 2002: -1.59, 2003: 0.9, 2004: 0.68, 2005: -0.1, 2006: 0.19, 2007: 0.3, 2008: -1.48, 2009: 1.02, 2010: 0.11, 2011: 0.41, 2012: -0.04, 2013: 0.44, 2014: -0.88, 2015: -0.14, 2016: -1.32, 2017: -1.25, 2018: 0.47, 2019: -1.04, 2020: -1.39, 2021: -1.46, 2022: -1.26, 2023: -1.67, 2024: -1.72}
+corr(north SPEI lag, north SPEI current) = 0.29
+quadratic wilaya trends {'north_spei6_lag': (np.float64(-0.0558), np.float64(0.375)), 'own_spei6': (np.float64(0.1783), np.float64(0.049))}
+quadratic wilaya trends {'north_spei6': (np.float64(-0.0594), np.float64(0.327)), 'own_spei6': (np.float64(0.2197), np.float64(0.028))}
+quadratic wilaya trends {'north_spei6_lag': (np.float64(-0.0672), np.float64(0.286)), 'north_spei6': (np.float64(-0.0751), np.float64(0.166)), 'own_spei6': (np.float64(0.2275), np.float64(0.017))}
+linear trends, lag + current: {'north_spei6_lag': (np.float64(-0.0991), np.float64(0.079)), 'north_spei6': (np.float64(-0.1121), np.float64(0.013)), 'own_spei6': (np.float64(0.2476), np.float64(0.005))}
+first differences + wilaya drift: {'d_north_spei6_lag': (np.float64(-0.0064), np.float64(0.905)), 'd_own_spei6': (np.float64(0.2695), np.float64(0.025))} n 115
+core5 2001-2015 only: {'north_spei6_lag': (np.float64(-0.1498), np.float64(0.001)), 'own_spei6': (np.float64(0.2685), np.float64(0.023))} n 75
+core5 without El Oued: {'north_spei6_lag': (np.float64(-0.1304), np.float64(0.042)), 'own_spei6': (np.float64(0.1748), np.float64(0.114))} n 96

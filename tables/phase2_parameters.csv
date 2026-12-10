@@ -1,0 +1,12 @@
+param,low,central,high,unit,source
+water_m3_ha_season,6500.0,6600.0,6710.0,m3/ha/season,"Blom-Zandstra & Michielsen 2020 (WUR WPR-1017): pivot 650 mm autumn 2018, 671 mm spring 2019"
+head_m,30.0,50.0,60.0,m,Aquifer at ~40-60 m (WUR 2020); phreatic substratum 50-90 m (Diaf et al. 2024); nexus-implied 50-65 m
+eta,0.45,0.55,0.65,-,"Pump-motor efficiency, engineering range (author's choice)"
+price_kwh_full,5.4796,5.4796,5.4796,DA/kWh,"Sonelgaz/CREG low-voltage tariff (S24-S27); full, unsubsidised = social cost"
+subsidy_south,0.65,0.65,0.65,-,65% electricity reduction for southern farmers (press-confirmed)
+decline_m_yr,0.29,1.0,2.37,m/yr,"Khezzani & Bouchemal 2018: 0.29 m/yr (2011) to 2.37 m/yr (2015), Souf network; central = author's choice"
+sat_thickness_m,30.0,40.0,60.0,m,"Exploitable saturated thickness of the phreatic aquifer (author's assumption, substratum 50-90 m)"
+r,0.03,0.05,0.08,-,Real discount rate (author's choice)
+yield_t_ha,29.3,32.0,35.8,t/ha,DSA El Oued 2016-2024 (digitized series): range of annual yields
+price_da_kg,30.0,45.0,60.0,DA/kg,"Farm-gate 30-60 DA/kg, mean 45 (TSA survey of El Oued growers)"
+cost_da_ha,1200000.0,850000.0,500000.0,DA/ha,Production costs 0.5-1.2 M DA/ha (TSA survey); low case uses high cost

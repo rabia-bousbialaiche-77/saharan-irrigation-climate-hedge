@@ -1,0 +1,14 @@
+The derived data, tables and figures in data/ (files computed by this project), tables/ and figures/
+are licensed under the Creative Commons Attribution 4.0 International licence (CC BY 4.0):
+https://creativecommons.org/licenses/by/4.0/
+
+Copyright (c) 2026 Rabia Bousbia Laiche and Rachid Belmessaoud
+
+Third-party inputs keep their own terms and must be cited to their producers:
+- Landsat Collection 2 (USGS), processed in Google Earth Engine: public domain (USGS); Earth Engine terms apply to the platform
+- GRACE/GRACE-FO: GFZ GravIS RL06 TWS (CC BY 4.0, doi:10.5880/GFZ.GRAVIS_06_L3_TWS); JPL GRACE mascon RL06.1 CRI (NASA, open)
+- GLDAS-2.1 Noah (NASA GES DISC, open); CHIRPS v2.0 (UCSB CHG, public domain); SPEIbase v2.10/v2.11 (CSIC, open, with attribution)
+- FAOSTAT (FAO, CC BY-NC-SA 3.0 IGO); World Development Indicators (World Bank, CC BY 4.0)
+- MADR Statistiques agricoles Série B 2016-2019 (Ministry of Agriculture, Algeria; public statistics, cite the source)
+- El Oued potato series: values read from Fig. 3 of Amrouni Sais et al. (2026), Annals of Arid Zone 65(1):209-219 (DSA El Oued data); cite that article
+- FAO GAUL 2015 boundaries (FAO, non-commercial use with attribution)

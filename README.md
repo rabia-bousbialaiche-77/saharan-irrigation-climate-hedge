@@ -4,7 +4,7 @@ Code and data for the paper prepared for the 7th International Conference on Dev
 
 Authors: **Rabia Bousbia Laiche** (ORCID [0000-0002-0150-4310](https://orcid.org/0000-0002-0150-4310)) and **Rachid Belmessaoud**, University of El Oued, Algeria.
 
-Archived version: DOI to be added on the first Zenodo release.
+Archived version: [https://doi.org/10.5281/zenodo.25055630](https://doi.org/10.5281/zenodo.25055630) (Zenodo, v1.0.0)
 
 ## Question and design
 
